@@ -17,7 +17,6 @@ else:
 >   File "E:/编程学习/python/练习/BMI计算.py", line 4, in <module>
 >     height =int(height)
 > ValueError: invalid literal for int() with base 10: '1.83'
-> ***
 
 （2）long(x [,base ])        将x转换为一个长整数    
 float(x )               将x转换到一个浮点数    

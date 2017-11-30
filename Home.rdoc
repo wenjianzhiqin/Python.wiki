@@ -1,0 +1,43 @@
+list
+Python内置的一种数据类型是列表：list。list是一种有序的集合，可以随时添加和删除其中的元素。
+1.用len()函数可以获得list元素的个数；
+2.要删除list末尾的元素，用pop()。
+3.要把某个元素替换成别的元素，可以直接赋值给对应的索引位置。
+也可以把元素插入到指定的位置，比如索引号为1的位置：
+>>> classmates.insert(1, 'Jack')
+>>> classmates
+['Michael', 'Jack', 'Bob', 'Tracy', 'Adam']
+tuple
+另一种有序列表叫元组：tuple。tuple和list非常类似，但是tuple一旦初始化就不能修改。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
